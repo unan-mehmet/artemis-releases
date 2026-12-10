@@ -1,2 +1,3 @@
 # artemis-releases
-Artemis Cruise Control - Android APK Releases
+This repository contains application release packages only.
+
